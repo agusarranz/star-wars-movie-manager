@@ -1,0 +1,10 @@
+﻿.vs/
+**/bin/
+**/obj/
+*.dll
+*.exe
+*.pdb
+*.user
+*.userosscache
+*.sln.docstates
+packages/

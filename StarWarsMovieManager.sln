@@ -1,0 +1,51 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StarWarsMovieManager.Application", "StarWarsMovieManager.Application\StarWarsMovieManager.Application.csproj", "{D8F2F0F2-2195-44FF-8FE5-EEED633C3B09}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StarWarsMovieManager.Domain", "StarWarsMovieManager.Domain\StarWarsMovieManager.Domain.csproj", "{C1F61B05-9DCD-473C-88EE-F96429AD7B0C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StarWarsMovieManager.Infrastructure", "StarWarsMovieManager.Infrastructure\StarWarsMovieManager.Infrastructure.csproj", "{BFED078C-F42D-405E-BB28-8339E28CED40}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StarWarsMovieManager.API", "StarWarsMovieManager.API\StarWarsMovieManager.API.csproj", "{2046518C-DF13-47CB-816B-CFD3B9EB08BE}"
+	ProjectSection(ProjectDependencies) = postProject
+		{BFED078C-F42D-405E-BB28-8339E28CED40} = {BFED078C-F42D-405E-BB28-8339E28CED40}
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Elementos de la solución", "Elementos de la solución", "{D107F4C8-89CC-BEA8-D3D7-CA6B7733353D}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D8F2F0F2-2195-44FF-8FE5-EEED633C3B09}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D8F2F0F2-2195-44FF-8FE5-EEED633C3B09}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D8F2F0F2-2195-44FF-8FE5-EEED633C3B09}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D8F2F0F2-2195-44FF-8FE5-EEED633C3B09}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C1F61B05-9DCD-473C-88EE-F96429AD7B0C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C1F61B05-9DCD-473C-88EE-F96429AD7B0C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C1F61B05-9DCD-473C-88EE-F96429AD7B0C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C1F61B05-9DCD-473C-88EE-F96429AD7B0C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BFED078C-F42D-405E-BB28-8339E28CED40}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BFED078C-F42D-405E-BB28-8339E28CED40}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BFED078C-F42D-405E-BB28-8339E28CED40}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BFED078C-F42D-405E-BB28-8339E28CED40}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2046518C-DF13-47CB-816B-CFD3B9EB08BE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2046518C-DF13-47CB-816B-CFD3B9EB08BE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2046518C-DF13-47CB-816B-CFD3B9EB08BE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2046518C-DF13-47CB-816B-CFD3B9EB08BE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F47B8DB3-CB10-4CDE-AD94-866D0473BB30}
+	EndGlobalSection
+EndGlobal
